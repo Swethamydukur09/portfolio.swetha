@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me - MYDUKUR SWETHA SREE</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 10% 10%, #111827 0%, var(--bg) 60%), var(--bg);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 32px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .card + .card { margin-top: 24px; }
+    /* Timeline */
+    .timeline { position: relative; list-style: none; padding-left: 22px; margin: 0; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 8px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: rgba(255,255,255,0.12);
+    }
+    .timeline-item { position: relative; padding: 0 0 16px 0; }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -2px;
+      top: 3px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px rgba(96,165,250,0.25);
+    }
+    .edu-title { margin: 0 0 4px 0; font-size: 18px; font-weight: 600; }
+    .edu-meta { margin: 0 0 8px 0; color: var(--muted); }
+    .edu-score { margin: 0; }
+    .project-title { margin: 0 0 4px 0; font-size: 18px; font-weight: 600; }
+    .skills-list { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .skills-category { margin: 0; }
+    .skills-category h3 { margin: 0 0 6px 0; font-size: 18px; font-weight: 600; }
+    .skills-category p { margin: 0; color: var(--text); }
+    .contact-list { list-style: none; padding: 0; margin: 0; }
+    .contact-list li { margin: 0 0 8px 0; }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 28px;
+      letter-spacing: 0.4px;
+    }
+    .name {
+      margin: 0 0 8px 0;
+      font-size: 22px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .location { color: var(--muted); margin: 0 0 16px 0; }
+    p { margin: 0 0 12px 0; }
+  </style>
+  <!-- If you later add a stylesheet file, you can link it here. -->
+</head>
+<body>
+  <main class="container">
+    <section id="about" class="card" aria-labelledby="about-title">
+      <h1 id="about-title">About Me</h1>
+      <h2 class="name">MYDUKUR SWETHA SREE</h2>
+      <p class="location">Kurnool</p>
+      <p>
+        I am passionate about technology, eager to learn, and motivated to contribute
+        to an organization’s success. I enjoy tackling new challenges, collaborating
+        with teams, and delivering meaningful results with professionalism and a
+        positive, approachable attitude.
+      </p>
+    </section>
+    <section id="objective" class="card" aria-labelledby="objective-title">
+      <h1 id="objective-title">Career Objective</h1>
+      <p>
+        To secure a challenging position in a reputable organization where I can expand my
+        knowledge, apply my skills, and make meaningful contributions while growing professionally.
+      </p>
+    </section>
+    <section id="education" class="card" aria-labelledby="education-title">
+      <h1 id="education-title">Education</h1>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <h3 class="edu-title">B.Tech in CSE (Data Science)</h3>
+          <p class="edu-meta">St Johns College of Engineering and Technology, Yemmiganur — 2022–Present</p>
+          <p class="edu-score"><strong>CGPA:</strong> 74%</p>
+        </li>
+        <li class="timeline-item">
+          <h3 class="edu-title">Intermediate</h3>
+          <p class="edu-meta">Deeksha Junior College, Yemmiganur — 2020–2022</p>
+          <p class="edu-score"><strong>Percentage:</strong> 55%</p>
+        </li>
+        <li class="timeline-item">
+          <h3 class="edu-title">SSC</h3>
+          <p class="edu-meta">Machani Somappa English Medium High School, Yemmiganur — 2019–2020</p>
+          <p class="edu-score"><strong>Percentage:</strong> 85%</p>
+        </li>
+      </ol>
+    </section>
+    <section id="projects" class="card" aria-labelledby="projects-title">
+      <h1 id="projects-title">Projects</h1>
+      <article>
+        <h3 class="project-title">Community Services Project on Horticulture</h3>
+        <p>
+          A community-focused initiative to promote horticulture awareness and engagement. The project
+          emphasized teamwork, on-ground interaction, and contributing positively to local communities
+          through educational outreach and collaborative activities.
+        </p>
+      </article>
+    </section>
+    <section id="skills" class="card" aria-labelledby="skills-title">
+      <h1 id="skills-title">Skills</h1>
+      <ul class="skills-list">
+        <li class="skills-category">
+          <h3>Programming Languages</h3>
+          <p>C, Basics of Python, DBMS</p>
+        </li>
+        <li class="skills-category">
+          <h3>Databases</h3>
+          <p>MySQL</p>
+        </li>
+        <li class="skills-category">
+          <h3>Tools</h3>
+          <p>Excel, Word</p>
+        </li>
+        <li class="skills-category">
+          <h3>Personal Skills</h3>
+          <p>Communication, Teamwork, Leadership</p>
+        </li>
+      </ul>
+    </section>
+    <section id="certifications" class="card" aria-labelledby="certifications-title">
+      <h1 id="certifications-title">Certifications</h1>
+      <article>
+        <h3 class="project-title">Overview of Geo Computation and Geo-Web Services</h3>
+        <p>Online course by IIRS, ISRO</p>
+      </article>
+    </section>
+    <section id="languages" class="card" aria-labelledby="languages-title">
+      <h1 id="languages-title">Languages</h1>
+      <p>English, Telugu</p>
+    </section>
+    <section id="hobbies" class="card" aria-labelledby="hobbies-title">
+      <h1 id="hobbies-title">Hobbies & Interests</h1>
+      <p>Reading books, Listening to music, Playing games</p>
+    </section>
+    <section id="contact" class="card" aria-labelledby="contact-title">
+      <h1 id="contact-title">Contact</h1>
+      <ul class="contact-list">
+        <li><strong>Phone:</strong> <a href="tel:+919121301434">(+91) 9121301434</a></li>
+        <li><strong>Email:</strong> <a href="mailto:mydukurswetha09@gmail.com">mydukurswetha09@gmail.com</a></li>
+        <li><strong>LinkedIn:</strong> <a id="linkedin-link" href="#" target="_blank" rel="noopener">Insert link if available</a></li>
+        <li><strong>Location:</strong> Kurnool</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
+
+
+
+
